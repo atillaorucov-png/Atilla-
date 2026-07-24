@@ -1,0 +1,12 @@
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# Editör
+.vscode/
+.idea/
+
+# Log ve geçici
+*.log
+*.tmp
+node_modules/

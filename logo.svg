@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" role="img" aria-label="araz">
+  <style>
+    .word { font-family: "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif; font-weight: 800; font-size: 96px; letter-spacing: -2px; }
+  </style>
+  <text x="150" y="86" text-anchor="middle" class="word">
+    <tspan fill="#7DB93E">ar</tspan><tspan fill="#E88A34">a</tspan><tspan fill="#7DB93E">z</tspan>
+  </text>
+  <!-- turuncu swoosh aksanı -->
+  <path d="M150 92 q26 8 52 -2 q-22 16 -52 6 z" fill="#E88A34"/>
+</svg>

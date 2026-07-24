@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bütün Məhsullar — Araz Supermarket</title>
+  <meta name="description" content="Araz Supermarket — bütün məhsullar kataloqu, qiymətlərlə. Meyvə-tərəvəz, süd, ət, baqqal, içki və daha çox." />
+  <link rel="icon" href="logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ÜST MENÜ -->
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>📞 Çağrı Mərkəzi: <a href="tel:924">(012) 924</a></span>
+        <span class="topbar-slogan">Siz harada, Araz orada!</span>
+      </div>
+    </div>
+    <nav class="nav container">
+      <a href="index.html" class="logo"><img src="logo.svg" alt="Araz Supermarket" /></a>
+      <button class="nav-toggle" aria-label="Menyu">☰</button>
+      <ul class="nav-links">
+        <li><a href="products.html" class="active-link">Bütün Məhsullar</a></li>
+        <li><a href="index.html#endirimler">Endirimlər</a></li>
+        <li><a href="index.html#kampaniyalar">Kampaniyalar</a></li>
+        <li><a href="index.html#cekilis">Çəkiliş</a></li>
+        <li><a href="index.html#magazalar">Mağazalar</a></li>
+        <li><a href="index.html#elaqe" class="btn-nav">Əlaqə</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- BAŞLIK -->
+  <section class="catalog-hero">
+    <div class="container">
+      <h1>Bütün Məhsullar</h1>
+      <p>Kateqoriyalar üzrə bütün məhsullar və qiymətlər. Axtarış edin və ya kateqoriya seçin.</p>
+    </div>
+  </section>
+
+  <!-- KATALOQ -->
+  <section class="section">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <input type="text" id="search" class="search-box" placeholder="🔍 Məhsul axtar..." />
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="cat-filters" id="catFilters"></div>
+      <div class="catalog-grid" id="catalogGrid"></div>
+      <p class="note">* Məhsullar real markalardır; qiymətlər təxmini/nümunə xarakteri daşıyır. Rəsmi və cari qiymətlər üçün <a href="https://www.arazmarket.az" target="_blank" rel="noopener">arazmarket.az</a> və ya Araz tətbiqinə baxın.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="logo.svg" alt="Araz Supermarket" class="footer-logo" />
+      <p>&copy; <span id="year"></span> Araz Supermarket · Veyseloğlu Qrupu. Bütün hüquqlar qorunur.</p>
+      <p class="disclaimer">Bu qeyri-rəsmi nümunə saytdır; təlim məqsədilə hazırlanmışdır.</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
